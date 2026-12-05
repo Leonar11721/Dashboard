@@ -1,0 +1,10 @@
+kind: pipeline
+type: docker
+name: pruebas-dashboard
+
+steps:
+  - name: compilar-y-probar
+    image: maven:3.9.9-eclipse-temurin-8
+    commands:
+      - mvn clean test
+
